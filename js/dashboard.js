@@ -12,7 +12,6 @@ const meses = [
     "Novembro",
     "Dezembro"
 ];
-
 const hoje = new Date();
 
 const diaAtual = hoje.getDate();
@@ -49,11 +48,7 @@ for(let dia = 1; dia <= ultimoDia; dia++){
     quadrado.textContent = dia;
 
     if(dia === diaAtual){
-
         quadrado.classList.add("hoje");
-
     }
-
     calendario.appendChild(quadrado);
-
 }
