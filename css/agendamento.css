@@ -1,12 +1,10 @@
 /* Variáveis de cor baseadas no seu design */
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 } 
-
         :root {
             --bg-page: #191919;
             --bg-container: #1a1a1a;
